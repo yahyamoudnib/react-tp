@@ -1,0 +1,20 @@
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.filtres, .stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.stats { font-weight: bold; }
+
+table { width: 100%; border-collapse: collapse; }
+th, td { border-bottom: 1px solid #ddd; padding: 10px; text-align: left; }
+
+.compact td, .compact th { padding: 2px 6px; font-size: 0.8rem; }
