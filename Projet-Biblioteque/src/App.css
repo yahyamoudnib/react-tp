@@ -1,0 +1,85 @@
+:root {
+  --bg: #ffffff;
+  --texte: #222;
+  --carte: #f6f6f6;
+  --bordure: #ddd;
+  --accent: #2196f3;
+}
+:root[data-theme="sombre"] {
+  --bg: #1b1b1f;
+  --texte: #eee;
+  --carte: #2a2a30;
+  --bordure: #444;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: var(--bg);
+  color: var(--texte);
+}
+
+a { color: var(--accent); }
+
+.navbar {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 12px 24px;
+  background: #222;
+}
+.navbar strong { color: white; margin-right: 20px; }
+.navbar a { color: #bbb; text-decoration: none; }
+.navbar a.active { color: gold; font-weight: bold; }
+.theme-btn { margin-left: auto; }
+
+.main { max-width: 900px; margin: 0 auto; padding: 20px; }
+
+.flash {
+  background: #e8f5e9;
+  color: #1b5e20;
+  padding: 10px 15px;
+  border-radius: 6px;
+}
+
+.stats, .liste, .filtres { display: flex; flex-wrap: wrap; gap: 15px; }
+.filtres { margin-bottom: 20px; align-items: center; }
+
+.stat, .card {
+  background: var(--carte);
+  border: 1px solid var(--bordure);
+  border-radius: 10px;
+  padding: 15px;
+}
+.stat { min-width: 170px; }
+.stat-titre { margin: 0; font-size: 0.85rem; opacity: 0.8; }
+.stat-valeur { margin: 5px 0 0; font-size: 1.8rem; font-weight: bold; }
+.stat.alerte { border-color: red; }
+.stat.alerte .stat-valeur { color: red; }
+
+.card { width: 240px; }
+.badge {
+  background: var(--accent);
+  color: white;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 0.8rem;
+}
+.dispo { color: green; }
+.indispo { color: orange; }
+.retard { color: red; font-weight: bold; }
+
+input, select {
+  padding: 8px;
+  border: 1px solid var(--bordure);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--texte);
+}
+form label { display: block; margin-top: 12px; font-weight: bold; }
+form input { width: 100%; box-sizing: border-box; }
+.erreur { color: red; font-size: 0.85rem; margin: 4px 0 0; }
+
+button { padding: 8px 14px; margin: 5px 5px 5px 0; cursor: pointer; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+.danger { background: #e53935; color: white; border: none; border-radius: 4px; }
