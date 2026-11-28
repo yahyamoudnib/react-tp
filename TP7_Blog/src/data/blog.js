@@ -1,0 +1,72 @@
+export const auteurs = [
+  { id: 1, nom: "Salma Benali", bio: "Développeuse front-end passionnée par React." },
+  { id: 2, nom: "Youssef Alami", bio: "Ingénieur logiciel, adepte du JavaScript moderne." },
+  { id: 3, nom: "Imane Idrissi", bio: "Designer UI/UX et autrice technique." },
+];
+
+export const articles = [
+  {
+    slug: "introduction-a-react",
+    titre: "Introduction à React",
+    auteurId: 1,
+    date: "2026-11-01",
+    contenu: "React est une bibliothèque JavaScript pour construire des interfaces utilisateur à base de composants.",
+    tags: ["react", "debutant"],
+  },
+  {
+    slug: "comprendre-usestate",
+    titre: "Comprendre useState",
+    auteurId: 1,
+    date: "2026-11-05",
+    contenu: "useState permet de gérer un état local dans un composant fonctionnel.",
+    tags: ["react", "hooks"],
+  },
+  {
+    slug: "useeffect-en-pratique",
+    titre: "useEffect en pratique",
+    auteurId: 2,
+    date: "2026-11-08",
+    contenu: "useEffect sert à synchroniser un composant avec un système externe : API, timers, DOM.",
+    tags: ["react", "hooks"],
+  },
+  {
+    slug: "javascript-es6",
+    titre: "Les bases d'ES6",
+    auteurId: 2,
+    date: "2026-11-12",
+    contenu: "Les arrow functions, la déstructuration et les modules ont changé la façon d'écrire du JavaScript.",
+    tags: ["javascript", "debutant"],
+  },
+  {
+    slug: "css-flexbox",
+    titre: "Maîtriser Flexbox",
+    auteurId: 3,
+    date: "2026-11-15",
+    contenu: "Flexbox simplifie l'alignement et la distribution de l'espace entre les éléments.",
+    tags: ["css", "design"],
+  },
+  {
+    slug: "react-router-guide",
+    titre: "Guide de React Router",
+    auteurId: 1,
+    date: "2026-11-18",
+    contenu: "React Router permet de créer des applications multi-pages côté client.",
+    tags: ["react", "routing"],
+  },
+  {
+    slug: "accessibilite-web",
+    titre: "Accessibilité web",
+    auteurId: 3,
+    date: "2026-11-22",
+    contenu: "Une interface accessible est utilisable par tous, y compris avec un lecteur d'écran.",
+    tags: ["design", "accessibilite"],
+  },
+  {
+    slug: "async-await",
+    titre: "Async / await",
+    auteurId: 2,
+    date: "2026-11-25",
+    contenu: "async/await rend le code asynchrone plus lisible que les chaînes de promesses.",
+    tags: ["javascript", "async"],
+  },
+];

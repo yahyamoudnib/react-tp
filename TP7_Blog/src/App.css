@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.navbar {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 12px 24px;
+  background: #222;
+}
+
+.navbar strong { color: white; margin-right: 20px; }
+.navbar a { color: #bbb; text-decoration: none; }
+.navbar a.active { color: gold; font-weight: bold; }
+
+.main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.carte {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px 15px;
+  margin-bottom: 12px;
+}
+
+.tag {
+  display: inline-block;
+  background: #eee;
+  padding: 2px 8px;
+  border-radius: 10px;
+  margin-right: 6px;
+  text-decoration: none;
+  color: #333;
+}
