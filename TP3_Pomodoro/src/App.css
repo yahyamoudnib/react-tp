@@ -1,0 +1,22 @@
+.app {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.temps {
+  font-size: 4rem;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+button {
+  padding: 8px 14px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+input[type="range"] {
+  width: 200px;
+}
